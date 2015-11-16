@@ -11,17 +11,16 @@ Database Application Web Crawler. All command should be run in the project root 
 * pip
 
 ### Python Packages
-Run 
+Use pip to install the required python packages:
 ```sh
 sudo pip install -r requirements.txt)         
 ```
-to install the required python packages
 
 ## Environments                                                                 
 
-set temperary pip user path (export PYTHONUSERBASE="/tmp/pip")                  
+- set temperary pip user path (export PYTHONUSERBASE="/tmp/pip")                  
 
-start virtualbox (vagrant up)                                                   
+- start virtualbox (vagrant up)                                                   
 if host machine is under proxy, open bootstrap.sh script and set http_proxy to the proxy
 The script install the requirements for virtual machine.                        
 If the start process stuck, it maybe because of proxy problem.                  
