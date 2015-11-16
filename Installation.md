@@ -1,10 +1,8 @@
-# db-webcrawler                                                                                                                                
-
-Database Application Web Crawler. All command should be run in the project root directory, only support linux
+#CMDBAL - Carnegie Mellon Database Application Library                                                                                                                              
 
 ## Install Requirements   
 ##### Software 
-Please install the following softwares                                  
+Please install the following softwares:                                 
 * virtualbox
 * python
 * vagrant
@@ -24,11 +22,14 @@ sudo pip install -r requirements.txt)
 export PYTHONUSERBASE="/tmp/pip"
 ```            
 
-- Start virtualbox:
+- Start virtual machine:
 ```sh
 vagrant up
 ```                                              
 If the host machine is using proxy, please edit the script bootstrap.sh and set http_proxy to the proxy that is to be used. 
+
+- Configure MySQL in Vagrant
+Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
 
 ## Setup Database                                                               
 
@@ -45,36 +46,19 @@ python manage.py loaddata library/fixtures/*.json
 ## Crawler and Deployer                                                         
 
 ##### Repository Crawler                                                          
-start repository crawler (python run_repo_crawler.py)
+- Start the repository crawler:
+```sh
+python scripts/crawl_repos.py
+```
 
-### Repository Deployer                                                         
-start repository deployer (python run_repo_deployer.py)                         
-try deploy a repository(python run_repo_deployer.py <repository_name>)          
-start repository deployer for a type (python run_repo_deployer.py <django or ror>)
-
-deploy a repository using previous attempt id (python deploy.py <attempt_id>)   
-
-### Package Crawler                                                             
-start package_crawler (python run_package_crawler.py)                           
-
-### Package Deployer                                                            
-start package_deployer (python run_package_deployer.py)                         
+##### Repository Deployer                                                         
+- Start the repository deployer:
+```sh
+python deploy_repos.py
+```                        
 
 ## Website                                                                      
-
-python manage.py runserver 0.0.0.0:8001                                         
-
-## Warning                                                                      
-the attempts_count field in repository table can only increase now, don't delete from entries attempt table, otherwise the attempt_count field in repository table is not correct.
-
-## Todo                                                                         
-Fill in the place holder for block_ports and unblock_ports functons in utils.py for security.
-virtual machine ports in use:                                                   
-port 22: for ssh                                                                
-port 3000: for running ruby on rails apps                                       
-port 8000: for running django apps                                              
-
-The log system needs improvement
-
-## Note:
-1. Add SQL General Log(my.cnf, chown sql.log file)
+- Start the web server
+```sh
+python manage.py runserver 0.0.0.0:8000                                         
+```
