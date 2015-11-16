@@ -2,14 +2,20 @@
 
 Database Application Web Crawler. All command should be run in the project root directory, only support linux
 
-# Install Requirements for Host Machine                                        
+# Install Requirements   
+## Software                                   
 * virtualbox
 * python
 * vagrant
 * unzip
 * pip
 
-## Installinstall pip requirement packages (sudo pip install -r requirements.txt)         
+## Python Packages
+Run 
+``sh
+``sudo pip install -r requirements.txt)         
+``
+to install the required python packages
 
 ## Environments                                                                 
 
