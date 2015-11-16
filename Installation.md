@@ -3,7 +3,8 @@
 Database Application Web Crawler. All command should be run in the project root directory, only support linux
 
 ## Install Requirements   
-##### Software                                   
+##### Software 
+Please install the following softwares                                  
 * virtualbox
 * python
 * vagrant
@@ -11,7 +12,7 @@ Database Application Web Crawler. All command should be run in the project root 
 * pip
 
 ##### Python Packages
-Use pip to install the required python packages:
+- Use pip to install the required python packages:
 ```sh
 sudo pip install -r requirements.txt)         
 ```
@@ -27,22 +28,23 @@ export PYTHONUSERBASE="/tmp/pip"
 ```sh
 vagrant up
 ```                                              
-if host machine is under proxy, open bootstrap.sh script and set http_proxy to the proxy
-The script install the requirements for virtual machine.                        
-If the start process stuck, it maybe because of proxy problem.                  
-The start of the script tries to configure proxy (setup http_proxy and proxy for apt-get) automatically, fix it if nessesary.
+If the host machine is using proxy, please edit the script bootstrap.sh and set http_proxy to the proxy that is to be used. 
 
 ## Setup Database                                                               
 
-create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
+- Create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
 
-load the data to the database (mysql xxx < db_webcrawler.sql)                   
+- Rename cmudbal/settings_example.py to cmudbal/settings.py, and set DATABASE configurations of this file according to your database.        
 
-change db_webcrawler/settings.py  DATABASE to the database to use               
+- Migrate database and load initial data:
+```sh
+python manage.py migrate
+python manage.py loaddata library/fixtures/*.json
+```
 
 ## Crawler and Deployer                                                         
 
-### Repository Crawler                                                          
+##### Repository Crawler                                                          
 start repository crawler (python run_repo_crawler.py)
 
 ### Repository Deployer                                                         
