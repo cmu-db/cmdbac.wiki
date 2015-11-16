@@ -18,9 +18,15 @@ sudo pip install -r requirements.txt)
 
 ## Environments                                                                 
 
-- set temperary pip user path (export PYTHONUSERBASE="/tmp/pip")                  
+- Set temperary pip user path:
+```sh
+export PYTHONUSERBASE="/tmp/pip"
+```            
 
-- start virtualbox (vagrant up)                                                   
+- Start virtualbox:
+```sh
+vagrant up
+```                                              
 if host machine is under proxy, open bootstrap.sh script and set http_proxy to the proxy
 The script install the requirements for virtual machine.                        
 If the start process stuck, it maybe because of proxy problem.                  
