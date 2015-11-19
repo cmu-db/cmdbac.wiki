@@ -1,5 +1,3 @@
-# Directory Organization
-
 The organization of directories for our project is as follows:
 ```
 ROOT
