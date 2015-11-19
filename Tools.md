@@ -1,5 +1,3 @@
-# Command Line Tool Tutorial
-
 ### Install Requirements
 To Start with, please install the required Python packages for running the command line tool. You can install them by pip as following
 ```sh
