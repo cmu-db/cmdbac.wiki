@@ -9,6 +9,7 @@
 
 ### Documentation
 * [Organization](https://github.com/cmu-db/db-webcrawler/wiki/Organization)
+* [Tools](https://github.com/cmu-db/db-webcrawler/wiki/Tools)
 
 ### Miscellaneous
 * [Miscellaneous] (https://github.com/cmu-db/db-webcrawler/wiki/Miscellaneous)
