@@ -1,4 +1,4 @@
-The directory organization of our project is as follows:
+The organization of our project is as follows:
 ```
 ROOT
 |-- cmudbal (Django project for the whole site)
