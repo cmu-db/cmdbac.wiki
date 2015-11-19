@@ -8,7 +8,7 @@
 * [Development](https://github.com/cmu-db/db-webcrawler/wiki/Development)
 
 ### Documentation
-* [Documentation](https://github.com/cmu-db/db-webcrawler/wiki/Documentation)
+* [Organization](https://github.com/cmu-db/db-webcrawler/wiki/Organization)
 
 ### Miscellaneous
 * [Miscellaneous] (https://github.com/cmu-db/db-webcrawler/wiki/Miscellaneous)
