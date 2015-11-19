@@ -5,12 +5,12 @@
 * [Installation] (https://github.com/cmu-db/db-webcrawler/wiki/Installation)
 
 ### Development
-* [Development](https://github.com/cmu-db/db-webcrawler/wiki/Development)
-
-### Documentation
 * [Organization](https://github.com/cmu-db/db-webcrawler/wiki/Organization)
 * [Crawlers](https://github.com/cmu-db/db-webcrawler/wiki/Crawlers)
 * [Deployers](https://github.com/cmu-db/db-webcrawler/wiki/Deployers)
+* [Development](https://github.com/cmu-db/db-webcrawler/wiki/Development)
+
+### Documentation
 * [Tools](https://github.com/cmu-db/db-webcrawler/wiki/Tools)
 
 ### Miscellaneous
