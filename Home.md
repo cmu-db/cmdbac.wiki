@@ -1,5 +1,5 @@
-**Welcome to the Peloton wiki. Please choose your topic from the sidebar on the right.**
+**Welcome to the CMUDBAL(Carnegie Mellon Database Application Library) wiki. Please choose your topic from the sidebar on the right.**
 
 <a name="what" />
-## What Is Peloton?
+## What Is CMUDBAL?
 TODO : add description
