@@ -1,5 +1,3 @@
-#CMDBAL - Carnegie Mellon Database Application Library                                                                                                                              
-
 ## Install Requirements   
 ##### Software 
 Please install the following softwares:                                 
