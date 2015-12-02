@@ -13,25 +13,6 @@ Please install the following softwares:
 sudo pip install -r requirements.txt     
 ```
 
-## Environments                                                                 
-
-- Set temperary pip user path:
-```sh
-export PYTHONUSERBASE="/tmp/pip"
-```            
-
-- Configure your vagrant file:
-Rename `vagrant/Vagrantfile_example` to `vagrant/Vagrantfile` and modify the configurations if necessary.
-
-- Start virtual machine:
-```sh
-vagrant up
-```                                              
-If the host machine is using proxy, please edit the script bootstrap.sh and set http_proxy to the proxy that is to be used. 
-
-- Configure MySQL in Vagrant
-Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
-
 ## Setup Database                                                               
 
 - Create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
