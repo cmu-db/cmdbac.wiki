@@ -12,7 +12,17 @@ If the host machine is using proxy, please edit the script bootstrap.sh and set 
 - Configure MySQL in Vagrant
 Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
 
+
 ## Crawler and Deployer                                                         
+
+##### Secrets
+As we crawl and download repositories from GitHub, you are supposed to provide a GitHub account for a better use of GitHub API. Please make a new direcotry `secrets` and add a new `secrets.json` file in the directory as:
+```
+{
+    'user': 'YOUR_GITHUB_USERNAME',
+    'pass': 'YOUR_GITHUB_PASSWORD'
+}
+```
 
 ##### Repository Crawler                                                          
 - Start the repository crawler:
