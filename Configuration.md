@@ -1,5 +1,3 @@
-# Confugrations   
-
 ## Configure Database                                                               
 
 - Create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
