@@ -3,7 +3,7 @@
 
 ### Installation
 * [Installation] (https://github.com/cmu-db/db-webcrawler/wiki/Installation)
-* [Configuration] (https://github.com/cmu-db/db-webcrawler/wiki/Configuration)
+* [Advance Configuration] (https://github.com/cmu-db/db-webcrawler/wiki/Configuration)
 
 ### Development
 * [Organization](https://github.com/cmu-db/db-webcrawler/wiki/Organization)
