@@ -1,14 +1,16 @@
-## Configure Database                                                               
+## Environments                                                                           
 
-- Create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
+- Configure your vagrant file:
+Rename `vagrant/Vagrantfile_example` to `vagrant/Vagrantfile` and modify the configurations if necessary.
 
-- Rename `cmudbal/settings_example.py` to `cmudbal/settings.py`, and set DATABASE configurations of this file according to your database.        
-
-- Migrate database and load initial data:
+- Start virtual machine:
 ```sh
-python manage.py migrate
-python manage.py loaddata library/fixtures/*.json
-```
+vagrant up
+```                                              
+If the host machine is using proxy, please edit the script bootstrap.sh and set http_proxy to the proxy that is to be used. 
+
+- Configure MySQL in Vagrant
+Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
 
 ## Crawler and Deployer                                                         
 
@@ -22,10 +24,4 @@ python scripts/crawl_repos.py
 - Start the repository deployer:
 ```sh
 python deploy_repos.py
-```                        
-
-## Website                                                                      
-- Start the web server
-```sh
-python manage.py runserver 0.0.0.0:8000                                         
-```
+```               
