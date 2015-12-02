@@ -10,7 +10,7 @@ Please install the following softwares:
 ##### Python Packages
 - Use pip to install the required python packages:
 ```sh
-sudo pip install -r requirements.txt)         
+sudo pip install -r requirements.txt     
 ```
 
 ## Environments                                                                 
