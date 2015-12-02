@@ -44,20 +44,6 @@ python manage.py migrate
 python manage.py loaddata library/fixtures/*.json
 ```
 
-## Crawler and Deployer                                                         
-
-##### Repository Crawler                                                          
-- Start the repository crawler:
-```sh
-python scripts/crawl_repos.py
-```
-
-##### Repository Deployer                                                         
-- Start the repository deployer:
-```sh
-python deploy_repos.py
-```                        
-
 ## Website                                                                      
 - Start the web server
 ```sh
