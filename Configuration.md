@@ -13,7 +13,11 @@ If the host machine is using proxy, please edit the script bootstrap.sh and set 
 Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
 
 - Configure Database Log Location
-Please configure the locations of log file in `cmudbac/settings.py` by modify the variable `LOG_FILE_LOCATION`.
+Please configure the locations of log file in `cmudbac/settings.py` by modifying the variable `LOG_FILE_LOCATION`.
+
+## Google Analytics
+Please change your Google Analytics in `cmudbac/settings.py` by modifying the variable `GOOGLE_ANALYTICS_KEY`.
+
 
 ## Crawler and Deployer                                                         
 
