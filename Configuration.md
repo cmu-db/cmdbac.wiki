@@ -12,6 +12,8 @@ If the host machine is using proxy, please edit the script bootstrap.sh and set 
 - Configure MySQL in Vagrant
 Please follow the steps in https://gist.github.com/demagu/578f61998fa0d4ea75d8.
 
+Note that you need to add user `vagrant` to the group `adm` to get the permission for reading the log files of MySQL.
+
 - Configure Database Log Location
 Please configure the locations of log file in `cmudbac/settings.py` by modifying the variable `LOG_FILE_LOCATION`.
 
