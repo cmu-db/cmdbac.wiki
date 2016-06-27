@@ -1,9 +1,9 @@
-**Welcome to the CMDBAC(Carnegie Mellon Database Application Catalog) wiki. Please choose your topic from the sidebar on the right.**
+**Welcome to the Carnegie Mellon Database Application Catalog (CMDBAC) wiki. Please choose your topic from the sidebar on the right.**
 
 <a name="what" />
 ## What is CMDBAC?
 
-The Carnegie Mellon Database Application Catalog (CMDBAC), is a collection of open-source database applications that you can run locally for benchmarking and experimentation. We have created an on-line repository that allows you to search for applications that have workload properties that are relevant to your research. 
+The CMDBAC is a collection of open-source database applications that you can run locally for benchmarking and experimentation. We have created an on-line repository that allows you to search for applications that have workload properties that are relevant to your research. 
 
 The first component is a crawler that finds database applications hosted on open-source repositories (e.g., GitHub). The crawler uses heuristics that allows it to identify whether a project uses a database for storage. We target web-based applications that use well-known web frameworks. Thus, we can identify whether a project is relevant if its source code references libraries from one of these frameworks.
 
