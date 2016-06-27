@@ -10,7 +10,6 @@
 * [Crawlers](https://github.com/cmu-db/db-webcrawler/wiki/Crawlers)
 * [Deployers](https://github.com/cmu-db/db-webcrawler/wiki/Deployers)
 * [Utils](https://github.com/cmu-db/db-webcrawler/wiki/Utils)
-* [Development](https://github.com/cmu-db/db-webcrawler/wiki/Development)
 
 ### Documentation
 * [Tools](https://github.com/cmu-db/db-webcrawler/wiki/Tools)
