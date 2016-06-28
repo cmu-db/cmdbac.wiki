@@ -4,31 +4,31 @@ To Start with, please install the required Python packages for running the comma
 $ pip install requests
 ```
 
-Please add enough permission for the main.py file as following
+Please add enough permission for the **local-deployer.py** file as following
 ```sh
-$ chmod +x main.py
+$ chmod +x local-deployer.py
 ```
 
 ### Get Attempt Information
 You can get the sufficient information of an attempt by running this command:
 ```sh
-$ ./main.py info -attempt ATTEMPT
+$ ./local-deployer.py info -attempt ATTEMPT
 ```
 where *ATTEMPT* is the id of the attempt you want to inquire. 
 
 If you want to know more information, you can type this command to get a help message:
 ```sh
-$ ./main.py info -h
+$ ./local-deployer.py info -h
 ```
 
 ### Running Benchmark
 A lot of arguments are required to run the benchmark. You can type this command to get the full information:
 ```sh
-./main.py benchmark -h
+./local-deployer.py benchmark -h
 ```
 We have provide you with a comprehensive illustraions about the arguments:
 ```sh
-usage: main.py benchmark [-h] [-attempt ATTEMPT] [-database DATABASE] [-host HOST] [-port PORT] [-name NAME] [-username USERNAME] [-password PASSWORD] [-num_threads NUM_THREADS] [-timeout TIMEOUT]
+usage: local-deployer.py benchmark [-h] [-attempt ATTEMPT] [-database DATABASE] [-host HOST] [-port PORT] [-name NAME] [-username USERNAME] [-password PASSWORD] [-num_threads NUM_THREADS] [-timeout TIMEOUT]
 
 optional arguments:
   -h, --help            show this help message and exit
