@@ -21,6 +21,9 @@ If you want to know more information, you can type this command to get a help me
 $ ./local-deployer.py info -h
 ```
 
+### Configure URLs
+For now, you may need to change the URLs(ATTEMPT_INFO_URL, ATTEMPT_BENCHMARK_URL) in the **local-deployer.py** to run it.
+
 ### Running Benchmark
 A lot of arguments are required to run the benchmark. You can type this command to get the full information:
 ```sh
