@@ -9,6 +9,9 @@ Please add enough permission for the **local-deployer.py** file as following
 $ chmod +x local-deployer.py
 ```
 
+### Configure URLs
+For now, you may need to change the URLs(ATTEMPT_INFO_URL, ATTEMPT_BENCHMARK_URL) in the **local-deployer.py** to run it.
+
 ### Get Attempt Information
 You can get the sufficient information of an attempt by running this command:
 ```sh
@@ -20,9 +23,6 @@ If you want to know more information, you can type this command to get a help me
 ```sh
 $ ./local-deployer.py info -h
 ```
-
-### Configure URLs
-For now, you may need to change the URLs(ATTEMPT_INFO_URL, ATTEMPT_BENCHMARK_URL) in the **local-deployer.py** to run it.
 
 ### Running Benchmark
 A lot of arguments are required to run the benchmark. You can type this command to get the full information:
