@@ -17,12 +17,18 @@ The list of commands and options for the deployer is available using the `--help
 $ ./local-deployer.py --help
 ```
 ### Get Attempt Information
-You can get information about an existing attempt in the CMDBAC by running this command:
+You can get information about an existing attempt in the CMDBAC using the `info` action:
 ```sh
-$ ./local-deployer.py info --attempt ATTEMPT
+$ ./local-deployer.py info --attempt=ATTEMPT
 ```
 where `ATTEMPT` is the id of the attempt you want to inquire. 
 
 ### Deploy Attempt
 The first step is to prepare the Vagrant environment on your local machine.
+
+### Use Different Catalog
+If you create your own local catalog, you can change use the `--catalog` option to change the URL for the deployer tool:
+```sh
+$ ./local-deployer.py info --attempt=ATTEMPT --catalog=http://hostname.com
+```
 
