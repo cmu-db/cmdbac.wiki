@@ -12,5 +12,5 @@
 * [Utils](https://github.com/cmu-db/db-webcrawler/wiki/Utils)
 
 ### Documentation
-* [Deployer Tool](https://github.com/cmu-db/db-webcrawler/wiki/Tools)
+* [Deployer Tool](https://github.com/cmu-db/db-webcrawler/wiki/Deployer-Tool)
 * [Attempt Status](https://github.com/cmu-db/db-webcrawler/wiki/Attempt-Status)
