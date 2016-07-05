@@ -25,7 +25,7 @@ $ ./local-deployer.py info --attempt=ATTEMPT
 where `ATTEMPT` is the id of the attempt you want to inquire. 
 
 ### Deploy Attempt
-The first step is to prepare the Vagrant environment on your local machine. See [here](https://github.com/cmu-db/cmdbac/wiki/Configuration) to configure the VM. After this, you can deploy the attempt locally using the `deploy` action:
+The first step is to prepare the Vagrant environment on your local machine, see [here](https://github.com/cmu-db/cmdbac/wiki/Configuration) to configure the VM. After this, you can deploy the attempt locally using the `deploy` action:
 ```sh
 $ ./local-deployer.py deploy --attempt=ATTEMPT --db-type={mysql,postgres,sqlite} --db-host=DB_HOST --db-port=DB_PORT --db-name=DB_NAME --db-user=DB_USER --db-pass=DB_PASS --num_threads=1 --timeout=60
 ```
