@@ -6,6 +6,7 @@ The CMDBAC's [deployer tool](https://github.com/cmu-db/cmdbac/blob/master/tools/
 To start, please install the required Python packages for running the command line tool. You can install them by pip as following
 ```sh
 $ pip install requests
+$ pip install django
 ```
 
 Please add enough permission for the **local-deployer.py** file as following
@@ -24,7 +25,10 @@ $ ./local-deployer.py info --attempt=ATTEMPT
 where `ATTEMPT` is the id of the attempt you want to inquire. 
 
 ### Deploy Attempt
-The first step is to prepare the Vagrant environment on your local machine.
+The first step is to prepare the Vagrant environment on your local machine. See [here](https://github.com/cmu-db/cmdbac/wiki/Configuration) to configure the VM. After this, you can deploy the attempt locally using the `deploy` action:
+```sh
+$ ./local-deployer.py deploy --attempt=ATTEMPT --db-type={mysql,postgres,sqlite} --db-host=DB_HOST --db-port=DB_PORT --db-name=DB_NAME --db-user=DB_USER --db-pass=DB_PASS --num_threads=1 --timeout=60
+```
 
 ### Use Different Catalog
 If you create your own local catalog, you can change use the `--catalog` option to change the URL for the deployer tool:
