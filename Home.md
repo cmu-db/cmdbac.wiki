@@ -1,4 +1,4 @@
-**Welcome to the Carnegie Mellon Database Application Catalog (CMDBAC) wiki. Please choose your topic from the sidebar on the right.**
+**Welcome to the [Carnegie Mellon Database Application Catalog](http://cmdbac.cs.cmu.edu/) (CMDBAC) wiki.**
 
 <a name="what" />
 ## What is CMDBAC?
