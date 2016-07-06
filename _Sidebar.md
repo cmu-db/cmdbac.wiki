@@ -14,3 +14,4 @@
 ### Documentation
 * [Deployer Tool](https://github.com/cmu-db/db-webcrawler/wiki/Deployer-Tool)
 * [Attempt Status](https://github.com/cmu-db/db-webcrawler/wiki/Attempt-Status)
+* [Search Options](https://github.com/cmu-db/db-webcrawler/wiki/Search-Options)
