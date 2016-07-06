@@ -17,7 +17,7 @@ sudo pip install -r requirements.txt
 
 - Create an database with utf8 character set. (especially these columns need utf8: character set. repository.description, repository.homepage, attempt.log)
 
-- Rename `cmudbal/settings_example.py` to `cmudbal/settings.py`, and set DATABASE configurations of this file according to your database.        
+- Rename `cmudbac/settings_example.py` to `cmudbac/settings.py`, and set DATABASE configurations of this file according to your database.        
 
 - Migrate database and load initial data:
 ```sh
