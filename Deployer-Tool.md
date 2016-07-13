@@ -32,7 +32,10 @@ $ ./local-deployer.py deploy --attempt=ATTEMPT \
    --db-host=DB_HOST --db-port=DB_PORT \
    --db-name=DB_NAME \
    --db-user=DB_USER \
-   --db-pass=DB_PASS
+   --db-pass=DB_PASS \
+   --num_threads=NUM_THREADS \
+   --timeout=TIMEOUT \
+   --db_size=DB_SIZE\
 ```
 
 ### Use Different Catalog
