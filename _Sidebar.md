@@ -1,9 +1,9 @@
 ### Home
-* [Home] (https://github.com/cmu-db/cmdbac/wiki)
+* [Home](https://github.com/cmu-db/cmdbac/wiki)
 
 ### Installation
-* [Installation] (https://github.com/cmu-db/cmdbac/wiki/Installation)
-* [Advanced Configuration] (https://github.com/cmu-db/cmdbac/wiki/Configuration)
+* [Installation](https://github.com/cmu-db/cmdbac/wiki/Installation)
+* [Advanced Configuration](https://github.com/cmu-db/cmdbac/wiki/Configuration)
 
 ### Development
 * [Organization](https://github.com/cmu-db/cmdbac/wiki/Organization)
